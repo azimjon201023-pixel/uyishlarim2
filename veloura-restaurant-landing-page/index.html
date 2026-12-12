@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Veloura — nafis muhit, unutilmas ta'm va yuqori darajadagi xizmat.">
+  <meta name="theme-color" content="#171512">
+  <title>Veloura — Fine Dining Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Asosiy navigatsiya">
+      <a class="brand" href="#home" aria-label="Veloura bosh sahifa">VELOURA<span>.</span></a>
+
+      <button class="menu-toggle" type="button" aria-label="Menyuni ochish"
+        aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#story">Biz haqimizda</a>
+        <a href="#menu">Menyu</a>
+        <a href="#contact">Aloqa</a>
+        <a class="nav-reserve" href="#reservation">Stol band qilish <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Nafis restoran interyeri"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> FINE DINING EXPERIENCE</p>
+        <h1>Har bir lahza —<br><em>o‘ziga xos ta’m.</em></h1>
+        <p class="hero-description">
+          Nafis taomlar, iliq muhit va unutilmas taassurotlar uyg‘unligi.
+          Veloura’da har bir tashrif alohida hikoyaga aylanadi.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#reservation">Stol band qilish <span>↗</span></a>
+          <a class="hero-link" href="#menu">Menyuni ko‘rish <span>↓</span></a>
+        </div>
+        <div class="hero-location">
+          <span class="location-line"></span>
+          <span>TOSHKENT · O‘ZBEKISTON</span>
+        </div>
+      </div>
+      <div class="hero-side-note">A TASTE TO REMEMBER</div>
+    </section>
+
+    <!-- Intro strip -->
+    <section class="intro-strip">
+      <div class="container intro-inner">
+        <span>SEASONAL INGREDIENTS</span><i>✦</i>
+        <span>THOUGHTFUL HOSPITALITY</span><i>✦</i>
+        <span>MEMORABLE MOMENTS</span>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="section story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-visual">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+            alt="Restoranda nafis dasturxon va taomlar"
+            loading="lazy">
+          <div class="image-caption"><span>01</span> THE ART OF DINING</div>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow eyebrow-dark">BIZNING HIKOYA</p>
+          <h2>Ta’m ortidagi<br><em>san’at va mehr.</em></h2>
+          <p class="story-lead">
+            Biz uchun restoran — shunchaki ovqatlanish joyi emas.
+            Bu yaqinlar bilan uchrashish, yangi ta’mlarni kashf etish
+            va lahzadan zavqlanish maskani.
+          </p>
+          <p class="story-text">
+            Oshpazlarimiz mavsumiy mahsulotlar, puxta tanlangan masalliqlar
+            va ijodiy yondashuv orqali har bir taomga o‘ziga xos xarakter bag‘ishlaydi.
+          </p>
+          <a class="underlined-link" href="#contact">Biz bilan tanishing <span>↗</span></a>
+          <div class="signature">Veloura <small>Hospitality with heart</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CHEF'S SELECTION</p>
+            <h2>Maxsus <em>menyumiz.</em></h2>
+          </div>
+          <p>Har bir taom — sifatli masalliqlar va ijodiy yondashuv natijasi.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Yangi sabzavotli salat" loading="lazy">
+              <span class="menu-tag">BOSHLANG‘ICH</span>
+            </div>
+            <div class="menu-info">
+              <div><h3>Garden Elegance</h3><span class="price">95 000 so‘m</span></div>
+              <p>Yangi ko‘katlar, mavsumiy sabzavotlar va maxsus sous.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85" alt="Restoran uslubida tayyorlangan asosiy taom" loading="lazy">
+              <span class="menu-tag">ASOSIY TAOM</span>
+            </div>
+            <div class="menu-info">
+              <div><h3>Veloura Signature</h3><span class="price">185 000 so‘m</span></div>
+              <p>Oshpaz tavsiyasi asosida tayyorlangan maxsus taom.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="https://images.unsplash.com/photo-1551024506-0 bedea?auto=format&fit=crop&w=900&q=85" alt="Shirin desert" loading="lazy">
+              <span class="menu-tag">DESERT</span>
+            </div>
+            <div class="menu-info">
+              <div><h3>Golden Moment</h3><span class="price">75 000 so‘m</span></div>
+              <p>Yengil krem, nafis tekstura va shirin yakun.</p>
+            </div>
+          </article>
+        </div>
+        <p class="menu-note">* Menyu va narxlar namunaviy. Restoran tomonidan tasdiqlanishi kerak.</p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience-section">
+      <div class="experience-image" role="img" aria-label="Romantik kechki ovqat uchun tayyorlangan stol"></div>
+      <div class="experience-content">
+        <p class="eyebrow">MORE THAN A MEAL</p>
+        <h2>Yaxshi ta’m.<br><em>Go‘zal xotiralar.</em></h2>
+        <p>Maxsus kechki ovqat, oilaviy uchrashuv yoki muhim sana — har bir vaziyat uchun o‘ziga xos muhit.</p>
+        <a class="button button-outline" href="#reservation">Tashrifni rejalashtirish <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="section reservation-section" id="reservation">
+      <div class="container reservation-grid">
+        <div class="reservation-copy">
+          <p class="eyebrow eyebrow-dark">YOUR TABLE AWAITS</p>
+          <h2>O‘zingizga<br><em>joy ajrating.</em></h2>
+          <p>Quyidagi formani to‘ldiring. Jamoamiz bandlov tafsilotlarini kelishish uchun siz bilan bog‘lanadi.</p>
+          <div class="reservation-detail"><span>⌖</span><div><strong>Manzil</strong><small>Toshkent, O‘zbekiston</small></div></div>
+          <div class="reservation-detail"><span>◷</span><div><strong>Ish vaqti</strong><small>Har kuni · 12:00 — 23:00</small></div></div>
+        </div>
+
+        <form class="reservation-form" id="reservation-form">
+          <h3>Bandlov so‘rovi</h3>
+          <p class="form-intro">Ma’lumotlaringizni kiriting</p>
+          <div class="form-row">
+            <label for="guest-name">Ism-familiya</label>
+            <input id="guest-name" name="name" type="text" placeholder="Ismingiz" autocomplete="name" required>
+          </div>
+          <div class="form-two-columns">
+            <div class="form-row">
+              <label for="guest-phone">Telefon raqam</label>
+              <input id="guest-phone" name="phone" type="tel" placeholder="+998 90 123 45 67" autocomplete="tel" required>
+            </div>
+            <div class="form-row">
+              <label for="guest-count">Mehmonlar soni</label>
+              <select id="guest-count" name="guests" required>
+                <option value="">Tanlang</option>
+                <option value="1">1 kishi</option>
+                <option value="2">2 kishi</option>
+                <option value="3">3 kishi</option>
+                <option value="4">4 kishi</option>
+                <option value="5">5 kishi</option>
+                <option value="6+">6 yoki undan ko‘p</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-two-columns">
+            <div class="form-row">
+              <label for="booking-date">Sana</label>
+              <input id="booking-date" name="date" type="date" required>
+            </div>
+            <div class="form-row">
+              <label for="booking-time">Vaqt</label>
+              <select id="booking-time" name="time" required>
+                <option value="">Tanlang</option>
+                <option>12:00</option><option>13:00</option><option>14:00</option>
+                <option>15:00</option><option>16:00</option><option>17:00</option>
+                <option>18:00</option><option>19:00</option><option>20:00</option>
+                <option>21:00</option><option>22:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="booking-note">Qo‘shimcha izoh <span>(ixtiyoriy)</span></label>
+            <textarea id="booking-note" name="note" rows="3" placeholder="Maxsus istaklaringiz..."></textarea>
+          </div>
+          <button class="button button-gold submit-button" type="submit">Bandlov so‘rovini yuborish <span>↗</span></button>
+          <p class="form-feedback" id="reservation-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">WE WOULD LOVE TO SEE YOU</p>
+        <h2>Keyingi go‘zal lahzangiz<br><em>Veloura’da boshlansin.</em></h2>
+        <div class="contact-meta">
+          <a href="tel:+998901234567">+998 90 123 45 67</a>
+          <span class="meta-divider"></span>
+          <a href="mailto:hello@veloura.uz">hello@veloura.uz</a>
+          <span class="meta-divider"></span>
+          <span>Toshkent, O‘zbekiston</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top">VELOURA<span>.</span></a>
+      <p>© <span id="current-year"></span> Veloura Restaurant. Barcha huquqlar himoyalangan.</p>
+      <a href="#top" class="footer-top">Yuqoriga ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Sahifa boshiga qaytish">↑</button>
+</body>
+</html>
